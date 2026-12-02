@@ -236,4 +236,9 @@ else
   echo "claude not found — skipping plugin and MCP setup"
 fi
 
+# 11. Codex: share the same global instructions
+CODEX_DIR="${CODEX_HOME:-$HOME/.codex}"
+mkdir -p "$CODEX_DIR"
+ln -sf "$DOTFILES_DIR/.pi/agent/AGENTS.md" "$CODEX_DIR/AGENTS.md"
+
 echo "Done! Restart your shell or run: source $XDG_CONFIG_HOME/zsh/.zshrc"

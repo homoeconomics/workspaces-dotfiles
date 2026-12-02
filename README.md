@@ -27,6 +27,8 @@ This will:
   datadog-pi-packages, the rtk extension, and the shared `AGENTS.md` linked
   into `~/.pi/agent`
 - Set up Claude Code plugin marketplaces, plugins, and MCP servers
+- Link the shared `AGENTS.md` into `~/.codex` so Codex follows the same
+  guidelines
 
 ## IdeaVim
 
