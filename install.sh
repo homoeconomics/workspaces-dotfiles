@@ -99,6 +99,7 @@ sudo apt-get update
 
 # 2. Symlink our antigen config as .zshrc.local
 mkdir -p "$XDG_CONFIG_HOME/zsh"
+ln -sf "$DOTFILES_DIR/zshenv" "$HOME/.zshenv"
 ln -sf "$DOTFILES_DIR/zshrc.local" "$XDG_CONFIG_HOME/zsh/.zshrc.local"
 ln -sf "$DOTFILES_DIR/zprofile.local" "$XDG_CONFIG_HOME/zsh/.zprofile.local"
 
