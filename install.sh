@@ -160,6 +160,11 @@ dogbrew install ddtool
 #    than CLAUDE.md: pi loads only the first match per directory and AGENTS.md
 #    outranks CLAUDE.md, so a stray AGENTS.md here would silently shadow ours.
 PI_AGENT_DIR="${PI_CODING_AGENT_DIR:-$HOME/.pi/agent}"
+# pi-setup clones ddoghq repos through the gh shim, which refuses every ddoghq
+# call until `gh-shim install` has created the ddoghq account's own config dir
+# (~/.config/gh-shim-ddoghq). pi-setup's error blames the SSH insteadOf rewrite
+# instead, which is a red herring. Rerunning gh-shim install is harmless.
+gh-shim install
 dogbrew install pi-setup && pi-setup
 pi install git:github.com/obra/superpowers
 pi install npm:@dietrichgebert/ponytail

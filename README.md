@@ -21,6 +21,8 @@ This will:
 - Install tools via mise: golangci-lint, lazygit, rtk
 - Install the latest ddtool via dogbrew (the image's copy is too old for the
   daily GitHub auth refresh in `zshrc.local`)
+- Set up the gh shim's separate ddoghq login (`gh-shim install`), which
+  `pi-setup` needs to clone ddoghq repos
 - Set up the pi coding agent: Datadog's golden config via `pi-setup`, the
   superpowers, ponytail, and pi-memory packages, the `claude-marketplace`,
   `nested-context`, `secret-redactor`, and `dd-pi-packages-sync` packages from
